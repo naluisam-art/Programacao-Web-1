@@ -12,6 +12,7 @@ body {
     background-color: #f4f7f6;
     color: #333333;
     line-height: 1.6;
+    font-size: 1rem;
 }
 
 /* ==========================================
@@ -23,6 +24,10 @@ header {
     padding: 2rem;
     text-align: center;
     border-bottom: 4px solid #1abc9c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 header h1 {
@@ -46,10 +51,18 @@ nav {
     text-align: center;
 }
 
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 nav a {
     color: #ffffff;
     text-decoration: none;
-    margin: 0 15px;
     font-weight: bold;
     transition: color 0.3s ease;
 }
@@ -90,6 +103,13 @@ p {
 .lista-interesses li {
     margin-bottom: 0.5rem;
     color: #555555;
+}
+
+/* Seção de Tecnologias / Cards com CSS Grid */
+.tecnologias-secao, .projetos-container, .grid-portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
 }
 
 /* ==========================================
@@ -165,14 +185,34 @@ footer {
     margin-top: 3rem;
     font-size: 0.9rem;
 }
-<footer>
-        <p>&copy; 2026 - Meu Projeto</p>
-    </footer>
 
-    <!-- COLE AQUI A NOVA SEÇÃO DE TECNOLOGIAS -->
-    <section class="tecnologias-secao">
-        <!-- (conteúdo dos cartões) -->
-    </section>
+/* ==========================================
+   7. DESIGN RESPONSIVO (MEDIA QUERIES)
+   ========================================== */
+@media (max-width: 768px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
 
-</body>
-</html>
+    nav ul {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    main {
+        padding: 0 10px;
+        margin: 1rem auto;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+
+    .tecnologias-secao, .projetos-container, .grid-portfolio {
+        grid-template-columns: 1fr;
+    }
+}
