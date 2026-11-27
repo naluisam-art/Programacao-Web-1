@@ -1,141 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Página Pessoal</title>
-<head>
-    <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Página Pessoal</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Utilidades</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <h1>Central de Utilidades</h1>
+    <p>Ferramentas simples e práticas para resolver situações do dia a dia.</p>
+  </header>
 
-    <!-- CABEÇALHO / CONTEÚDO ANTERIOR DA PÁGINA PESSOAL -->
-    <header>
-        <h1>Minha Página Pessoal</h1>
-        <p>Bem-vindo ao meu site!</p>
-    </header>
-
-    <main>
-        <!-- Seção Sobre Mim (Exemplo da atividade anterior) -->
-        <section id="sobre">
-            <h2>Sobre Mim</h2>
-            <p>Olá! Esta é a minha página pessoal desenvolvida para a disciplina de Programação Web I.</p>
-            <!-- Exibindo a foto da pasta img conforme a estrutura do projeto -->
-            <img src="img/foto.jpg" alt="Minha foto de perfil" width="200">
-        </section>
-
-        <!-- NOVIDADE DESTA ATIVIDADE: Seção "Entre em contato" -->
-        <section id="contato">
-            <h2>Entre em contato</h2>
-            
-            <form action="#" method="POST">
-                <!-- Agrupamento de campos relacionados -->
-                <fieldset>
-                    <legend>Formulário de Contato</legend>
-
-                    <!-- Campo Nome -->
-                    <div>
-                        <label for="nome">Nome:</label>
-                        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
-                    </div>
-
-                    <!-- Campo E-mail -->
-                    <div>
-                        <label for="email">E-mail:</label>
-                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
-                    </div>
-
-                    <!-- Campo Assunto -->
-                    <div>
-                        <label for="assunto">Assunto:</label>
-                        <input type="text" id="assunto" name="assunto" required placeholder="Assunto da mensagem">
-                    </div>
-
-                    <!-- Campo Mensagem -->
-                    <div>
-                        <label for="mensagem">Mensagem:</label>
-                        <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Escreva sua mensagem aqui..."></textarea>
-                    </div>
-
-                    <!-- Botões de Enviar e Limpar -->
-                    <div>
-                        <button type="submit">Enviar</button>
-                        <button type="reset">Limpar</button>
-                    </div>
-
-                </fieldset>
-            </form>
-        </section>
-    </main>
-
-    <!-- RODAPÉ -->
-    <footer>
-        <p>&copy; 2026 - Meu Projeto</p>
-    </footer>
-<!-- NOVIDADE DESTA ATIVIDADE: Seção Tecnologias e Interesses -->
-    <section class="tecnologias-secao">
-        <h2>Tecnologias e Interesses</h2>
-        <p class="secao-subtitulo">Tecnologias, ferramentas e áreas que estudo e tenho interesse.</p>
-        
-        <div class="grid-cartoes">
-            <!-- Cartão 1 -->
-            <article class="cartao">
-                <div class="cartao-cabecalho">
-                    <span class="icone">&lt;/&gt;</span>
-                    <h3>Desenvolvimento Web</h3>
-                </div>
-                <p>Criação de sites e aplicações Web com HTML, CSS e JavaScript.</p>
-                <div class="cartao-tags">
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JavaScript</span>
-                </div>
-            </article>
-
-            <!-- Cartão 2 -->
-            <article class="cartao">
-                <div class="cartao-cabecalho">
-                    <span class="icone">☕</span>
-                    <h3>Java</h3>
-                </div>
-                <p>Desenvolvimento de aplicações back-end, com foco em qualidade e boas práticas.</p>
-                <div class="cartao-tags">
-                    <span class="tag">Java</span>
-                    <span class="tag">Spring</span>
-                    <span class="tag">JPA</span>
-                </div>
-            </article>
-
-            <!-- Cartão 3 -->
-            <article class="cartao">
-                <div class="cartao-cabecalho">
-                    <span class="icone">🗄️</span>
-                    <h3>Banco de Dados</h3>
-                </div>
-                <p>Modelagem, consulta e persistência de dados em aplicações.</p>
-                <div class="cartao-tags">
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">MySQL</span>
-                </div>
-            </article>
-
-            <!-- Cartão 4 -->
-            <article class="cartao">
-                <div class="cartao-cabecalho">
-                    <span class="icone">🔀</span>
-                    <h3>Controle de Versão</h3>
-                </div>
-                <p>Versionamento de código, colaboração e organização de projetos.</p>
-                <div class="cartao-tags">
-                    <span class="tag">Git</span>
-                    <span class="tag">GitHub</span>
-                </div>
-            </article>
-        </div>
+  <main>
+    <section>
+      <h2>Ferramentas disponíveis</h2>
+      <ul>
+        <li><strong>Calculadora de Descontos:</strong> calcula o valor economizado e o preço final de um produto.</li>
+        <li><strong>Calculadora de Parcelas:</strong> calcula o valor de cada parcela de uma compra sem juros.</li>
+        <li><strong>Simulador de Investimentos:</strong> simula a evolução de um investimento ao longo do tempo.</li>
+        <li><strong>Divisor de Despesas:</strong> soma diferentes despesas e calcula quanto cada pessoa deve pagar.</li>
+      </ul>
     </section>
+  </main>
+
+  <footer>
+    <p>2026 — Central de Utilidades</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
